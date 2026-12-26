@@ -1,4 +1,4 @@
-# BrainTumor_Classifier\
+# BrainTumor_Classifier
 
 *Dataset Info: Brain Tumor dataset posted by Jun Cheng on figshare.com*\
 
