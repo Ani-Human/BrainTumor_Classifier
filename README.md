@@ -4,4 +4,5 @@
 \
 • 1: Meningioma (708 images)\
 • 2: Glioma (1,426 images)\
-• 3: Pituitary tumor (930 images)\
+• 3: Pituitary tumor (930 images)
+\
